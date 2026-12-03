@@ -6,13 +6,13 @@ Site pessoal do Mateus Santos: livros e resenhas, gostos, hobbies e contato.
 
 No ar: https://sobremim-three.vercel.app
 
-Página estática em um único `index.html`, sem build e sem dependências.
+Página estática em um único `index.html`, sem build e sem dependências. A estrutura de cada seção está em [DESIGN.md](DESIGN.md).
 
 ## Editar conteúdo
 
 Livros, resenhas, gostos e hobbies ficam no bloco `EDITE SEUS DADOS AQUI`, dentro do `<script>` no fim do `index.html`.
 
-Livro: `{titulo, autor, nota, ano, capa, resumo, resenha}`. Nota `null` mostra "Lendo agora"; `ano`, `capa` e `resenha` são opcionais. Clicar num livro abre a ficha com tudo isso.
+Livro: `{titulo, autor, nota, ano, capa, resumo, resenha}`. A faixa "Agora" (ouvindo, assistindo, tocando) fica na lista `agora`, no mesmo bloco. Nota `null` mostra "Lendo agora"; `ano`, `capa` e `resenha` são opcionais. Clicar num livro abre a ficha com tudo isso.
 
 A imagem de prévia do link é `og.png` (1200×630). A filosofia visual dela está em [arte/marginalia.md](arte/marginalia.md).
 
